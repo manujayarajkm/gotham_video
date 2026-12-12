@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=Nox Player
+Comment=Gotham Video Player
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/noxplayer %u
+Terminal=false
+Type=Application
+Icon=noxplayer
+Categories=Utility;
+StartupWMClass=noxplayer
+
+ 

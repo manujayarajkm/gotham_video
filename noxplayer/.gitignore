@@ -1,0 +1,9 @@
+.task
+.wails
+bin
+*.syso
+build/windows/libmpv-2.dll
+libmpv-2.dll
+build/windows/nsis/MicrosoftEdgeWebview2Setup.exe
+frontend/dist
+frontend/node_modules
